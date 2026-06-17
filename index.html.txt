@@ -1,0 +1,41 @@
+<div class="card" id="pagina5">
+    <h1>💌 Para Você, Meu Amor 💌</h1>
+
+    <p>
+        🌹❤️🌹❤️🌹❤️🌹❤️🌹
+        <br><br>
+
+        Meu amor,
+
+        Talvez eu nunca consiga encontrar palavras suficientes para descrever tudo o que sinto por você, mas quero tentar.
+
+        Você chegou na minha vida e transformou meus dias. Seus sorrisos iluminam momentos difíceis, seu carinho me faz sentir amado e sua companhia faz qualquer lugar se tornar especial.
+
+        ✨💖✨💖✨💖✨
+
+        Cada conversa nossa, cada risada, cada momento juntos virou uma lembrança que guardo com muito carinho no coração.
+
+        Eu amo o seu jeito, amo a pessoa que você é e amo tudo o que construímos juntos.
+
+        🥰💕🥰💕🥰💕🥰
+
+        Quero continuar criando memórias ao seu lado, vivendo novas experiências e compartilhando a vida com você.
+
+        Obrigado por existir.
+        Obrigado por me amar.
+        Obrigado por ser você.
+
+        ❤️🌹❤️🌹❤️🌹❤️🌹❤️
+
+        Eu te amo mais do que qualquer código deste site consegue explicar.
+
+        E se existe uma certeza que eu tenho, é que escolheria você mil vezes.
+
+        💞✨♾️✨💞
+    </p>
+
+    <h2>
+        Com todo o meu amor,<br><br>
+        Bicudo ❤️
+    </h2>
+</div>
